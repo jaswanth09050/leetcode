@@ -9,12 +9,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jaswanth09050/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/jaswanth09050/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaswanth09050/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/jaswanth09050/leetcode/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaswanth09050/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/jaswanth09050/leetcode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -32,10 +34,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/jaswanth09050/leetcode/tree/master/0007-reverse-integer) |
+| [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
@@ -45,4 +49,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/jaswanth09050/leetcode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
