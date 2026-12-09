@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/jaswanth09050/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/jaswanth09050/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/jaswanth09050/leetcode/tree/master/0704-binary-search) |
+| [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/jaswanth09050/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jaswanth09050/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/jaswanth09050/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/jaswanth09050/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/jaswanth09050/leetcode/tree/master/0344-reverse-string) |
+| [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/jaswanth09050/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/jaswanth09050/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/jaswanth09050/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
+| [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 | [1672-richest-customer-wealth](https://github.com/jaswanth09050/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Divide and Conquer
 |  |
@@ -130,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 | [1920-build-array-from-permutation](https://github.com/jaswanth09050/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/jaswanth09050/leetcode/tree/master/1929-concatenation-of-array) |
 ## Counting
