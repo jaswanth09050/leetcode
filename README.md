@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/jaswanth09050/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/jaswanth09050/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
+| [1137-n-th-tribonacci-number](https://github.com/jaswanth09050/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/jaswanth09050/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/jaswanth09050/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/jaswanth09050/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/jaswanth09050/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jaswanth09050/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1137-n-th-tribonacci-number](https://github.com/jaswanth09050/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -160,4 +162,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jaswanth09050/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+## Memoization
+|  |
+| ------- |
+| [1137-n-th-tribonacci-number](https://github.com/jaswanth09050/leetcode/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
