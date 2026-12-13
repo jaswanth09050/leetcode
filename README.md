@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/jaswanth09050/leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/jaswanth09050/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/jaswanth09050/leetcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/jaswanth09050/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 | [1137-n-th-tribonacci-number](https://github.com/jaswanth09050/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/jaswanth09050/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/jaswanth09050/leetcode/tree/master/0258-add-digits) |
 | [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 | [1920-build-array-from-permutation](https://github.com/jaswanth09050/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/jaswanth09050/leetcode/tree/master/1929-concatenation-of-array) |
@@ -169,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/jaswanth09050/leetcode/tree/master/1137-n-th-tribonacci-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/jaswanth09050/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
