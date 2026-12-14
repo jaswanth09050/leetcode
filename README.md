@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/jaswanth09050/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/jaswanth09050/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/jaswanth09050/leetcode/tree/master/1952-three-divisors) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/jaswanth09050/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Sorting
 |  |
 | ------- |
