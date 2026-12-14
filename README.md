@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaswanth09050/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/jaswanth09050/leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/jaswanth09050/leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/jaswanth09050/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/jaswanth09050/leetcode/tree/master/0344-reverse-string) |
 | [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jaswanth09050/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/jaswanth09050/leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/jaswanth09050/leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/jaswanth09050/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/jaswanth09050/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/jaswanth09050/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/jaswanth09050/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/jaswanth09050/leetcode/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/jaswanth09050/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/jaswanth09050/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/jaswanth09050/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jaswanth09050/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -190,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/jaswanth09050/leetcode/tree/master/1952-three-divisors) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/jaswanth09050/leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
