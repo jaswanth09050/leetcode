@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/jaswanth09050/leetcode/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/jaswanth09050/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1768-merge-strings-alternately](https://github.com/jaswanth09050/leetcode/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/jaswanth09050/leetcode/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/jaswanth09050/leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/jaswanth09050/leetcode/tree/master/0709-to-lower-case) |
+| [1768-merge-strings-alternately](https://github.com/jaswanth09050/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Math
 |  |
 | ------- |
