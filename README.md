@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/jaswanth09050/leetcode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/jaswanth09050/leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaswanth09050/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/jaswanth09050/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/jaswanth09050/leetcode/tree/master/0202-happy-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/jaswanth09050/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/jaswanth09050/leetcode/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/jaswanth09050/leetcode/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/jaswanth09050/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/jaswanth09050/leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/jaswanth09050/leetcode/tree/master/0709-to-lower-case) |
 | [1768-merge-strings-alternately](https://github.com/jaswanth09050/leetcode/tree/master/1768-merge-strings-alternately) |
