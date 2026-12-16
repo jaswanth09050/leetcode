@@ -1,11 +1,10 @@
 class Solution(object):
     def firstUniqChar(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
+        counts = {}
+        for ch in s:
+            counts[ch] = counts.get(ch, 0) + 1
+            
         for i, ch in enumerate(s):
-            if ch not in s[:i] and ch not in s[i+1:]:
+            if counts[ch] == 1:
                 return i
-        
         return -1
