@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/jaswanth09050/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/jaswanth09050/leetcode/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/jaswanth09050/leetcode/tree/master/1108-defanging-an-ip-address) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/jaswanth09050/leetcode/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/jaswanth09050/leetcode/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jaswanth09050/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/jaswanth09050/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/jaswanth09050/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/jaswanth09050/leetcode/tree/master/1512-number-of-good-pairs) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/jaswanth09050/leetcode/tree/master/1704-determine-if-string-halves-are-alike) |
 ## Counting Sort
 |  |
 | ------- |
