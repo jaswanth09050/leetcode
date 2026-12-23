@@ -5,12 +5,7 @@ class Solution(object):
         :type nums2: List[int]
         :rtype: List[int]
         """
-        i=0
-        r=[]
-        for num in nums1:
-            if num in nums2 and num not in r:
-                r.append(num)
-        return r
+        return list(set(nums1) & set(nums2))
 
 
 
